@@ -1,6 +1,6 @@
 # Dislike Count
 
-A small Chrome/Edge extension (Manifest V3) that shows the dislike count next to the dislike button on YouTube watch pages.
+A small browser extension (Manifest V3) that shows the dislike count next to the dislike button on YouTube watch pages.
 
 ## Where the number comes from
 
