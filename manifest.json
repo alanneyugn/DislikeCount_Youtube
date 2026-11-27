@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Dislike Count",
+  "version": "1.0.0",
+  "description": "Shows the estimated dislike count on YouTube videos.",
+  "minimum_chrome_version": "116",
+
+  "permissions": [],
+  "host_permissions": ["https://returnyoutubedislikeapi.com/*"],
+
+  "background": {
+    "service_worker": "src/background.js"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["src/content.js"],
+      "css": ["src/content.css"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self'; connect-src https://returnyoutubedislikeapi.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+  },
+
+  "externally_connectable": { "ids": [], "matches": [] },
+
+  "web_accessible_resources": []
+}

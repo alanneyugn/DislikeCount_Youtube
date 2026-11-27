@@ -1,0 +1,17 @@
+/* Let the segmented dislike button grow to fit the count. */
+button.dlc-has-count {
+  width: auto !important;
+  min-width: 0 !important;
+  display: inline-flex !important;
+  align-items: center;
+  padding: 0 16px 0 12px !important;
+}
+
+.dlc-dislike-count {
+  margin-left: 6px;
+  font-size: 1.4rem;
+  font-weight: 500;
+  line-height: 2rem;
+  white-space: nowrap;
+  pointer-events: none;
+}
