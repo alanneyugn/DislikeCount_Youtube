@@ -8,7 +8,7 @@ YouTube stopped making dislike counts public in December 2021, so no extension c
 
 ## Install
 
-1. Open `chrome://extensions` (or `edge://extensions`).
+1. Open `brave://extensions`.
 2. Turn on **Developer mode**.
 3. Click **Load unpacked** and select this folder.
 4. Open any YouTube video.
